@@ -1,0 +1,11 @@
+Campus Print Centre - test credentials
+
+Staff requester
+  username: requester1
+  password: Request@123
+
+Print operator
+  username: operator1
+  password: Operator@123
+
+API base URL: (put your hosted URL here, e.g. https://yoursite.atwebpages.com/api.php)

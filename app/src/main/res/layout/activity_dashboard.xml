@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:background="@drawable/bg_header" android:orientation="vertical"
+            android:padding="24dp" android:paddingBottom="36dp">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="🖨  Print Centre" android:textColor="#BBDEFB" android:textSize="14sp" />
+            <TextView android:id="@+id/tvWelcome" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:textSize="24sp" android:textStyle="bold"
+                android:textColor="#FFFFFF" android:layout_marginTop="8dp" />
+            <TextView android:id="@+id/tvRole" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:textColor="#FFFFFF"
+                android:layout_marginTop="6dp" />
+        </LinearLayout>
+
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="20dp">
+            <Button android:id="@+id/btnNewJob" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="➕  Submit new print job"
+                android:layout_marginTop="8dp" />
+            <Button android:id="@+id/btnMyJobs" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="📄  My print jobs"
+                style="@style/Widget.PrintCentre.Button.Outline" android:layout_marginTop="12dp" />
+            <Button android:id="@+id/btnActive" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="📥  Active jobs"
+                android:layout_marginTop="8dp" />
+            <Button android:id="@+id/btnHistory" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="🗂  Cancelled jobs history"
+                style="@style/Widget.PrintCentre.Button.Outline" android:layout_marginTop="12dp" />
+            <Button android:id="@+id/btnRegister" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="👤  Register staff requester"
+                style="@style/Widget.PrintCentre.Button.Outline" android:layout_marginTop="12dp" />
+            <Button android:id="@+id/btnLogout" android:layout_width="match_parent"
+                android:layout_height="wrap_content" android:text="Log out"
+                style="@style/Widget.PrintCentre.Button.Danger" android:layout_marginTop="32dp" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>

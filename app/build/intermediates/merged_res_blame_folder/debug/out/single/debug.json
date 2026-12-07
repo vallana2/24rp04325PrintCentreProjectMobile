@@ -1,0 +1,62 @@
+[
+    {
+        "merged": "com.printcentre.app-merged_res-20:/drawable_bg_input.xml.flat",
+        "source": "com.printcentre.app-main-22:/drawable/bg_input.xml"
+    },
+    {
+        "merged": "com.printcentre.app-merged_res-20:/drawable_bg_header.xml.flat",
+        "source": "com.printcentre.app-main-22:/drawable/bg_header.xml"
+    },
+    {
+        "merged": "com.printcentre.app-merged_res-20:/layout_activity_register.xml.flat",
+        "source": "com.printcentre.app-main-22:/layout/activity_register.xml"
+    },
+    {
+        "merged": "com.printcentre.app-merged_res-20:/layout_activity_dashboard.xml.flat",
+        "source": "com.printcentre.app-main-22:/layout/activity_dashboard.xml"
+    },
+    {
+        "merged": "com.printcentre.app-merged_res-20:/layout_activity_login.xml.flat",
+        "source": "com.printcentre.app-main-22:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.printcentre.app-merged_res-20:/drawable_bg_button_success.xml.flat",
+        "source": "com.printcentre.app-main-22:/drawable/bg_button_success.xml"
+    },
+    {
+        "merged": "com.printcentre.app-merged_res-20:/layout_activity_job_form.xml.flat",
+        "source": "com.printcentre.app-main-22:/layout/activity_job_form.xml"
+    },
+    {
+        "merged": "com.printcentre.app-merged_res-20:/drawable_bg_button_primary.xml.flat",
+        "source": "com.printcentre.app-main-22:/drawable/bg_button_primary.xml"
+    },
+    {
+        "merged": "com.printcentre.app-merged_res-20:/layout_item_job.xml.flat",
+        "source": "com.printcentre.app-main-22:/layout/item_job.xml"
+    },
+    {
+        "merged": "com.printcentre.app-merged_res-20:/drawable_bg_button_outline.xml.flat",
+        "source": "com.printcentre.app-main-22:/drawable/bg_button_outline.xml"
+    },
+    {
+        "merged": "com.printcentre.app-merged_res-20:/drawable_ic_launcher.xml.flat",
+        "source": "com.printcentre.app-main-22:/drawable/ic_launcher.xml"
+    },
+    {
+        "merged": "com.printcentre.app-merged_res-20:/layout_activity_job_list.xml.flat",
+        "source": "com.printcentre.app-main-22:/layout/activity_job_list.xml"
+    },
+    {
+        "merged": "com.printcentre.app-merged_res-20:/drawable_bg_button_danger.xml.flat",
+        "source": "com.printcentre.app-main-22:/drawable/bg_button_danger.xml"
+    },
+    {
+        "merged": "com.printcentre.app-merged_res-20:/drawable_bg_card.xml.flat",
+        "source": "com.printcentre.app-main-22:/drawable/bg_card.xml"
+    },
+    {
+        "merged": "com.printcentre.app-merged_res-20:/layout_activity_job_detail.xml.flat",
+        "source": "com.printcentre.app-main-22:/layout/activity_job_detail.xml"
+    }
+]
